@@ -18,6 +18,6 @@
 # that is the first thing to compare.
 
 sglang==0.5.20
-transformers==5.12.1
+transformers==5.25.0
 numpy==2.3.5
 nvidia-ml-py==13.610.43   # provides the `pynvml` module used for power/energy readings
