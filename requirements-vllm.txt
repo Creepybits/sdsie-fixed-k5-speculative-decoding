@@ -16,7 +16,7 @@
 # vLLM's own installation instructions for selecting one.
 
 vllm==0.32.0
-transformers==5.15.1
+transformers==5.25.0
 numpy==2.3.5
 nvidia-ml-py==13.610.43   # provides the `pynvml` module used for power/energy readings
 matplotlib==3.11.1        # only needed for the plot_*.py scripts
