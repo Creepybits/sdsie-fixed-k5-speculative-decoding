@@ -17,7 +17,7 @@
 # They are deliberately not pinned here; if a clean install behaves differently,
 # that is the first thing to compare.
 
-sglang==0.5.20
+sglang==1.0.0
 transformers==5.12.1
 numpy==2.3.5
 nvidia-ml-py==13.610.43   # provides the `pynvml` module used for power/energy readings
